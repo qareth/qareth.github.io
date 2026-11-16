@@ -93,6 +93,7 @@ const GENIALLY_SEMANA = {
   2: "https://view.genially.com/6a8f0f554405b72ddafd85eb",
   3: "https://view.genially.com/6a9074098cc92b3e197e82f1",
   4: "https://view.genially.com/6a9075c18cc92b3e197ed607",
+  5: "https://view.genially.com/6a9083a76971dbf3aeacceb4",
 };
 
 // Genially de cada actividad (pestañas de la página Actividades). Ejemplo:
